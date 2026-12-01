@@ -313,11 +313,36 @@ if (window.hasTextTransformerLoaded) {
                       '<a href="' + url + '" target="_blank" style="color:#2196F3;text-decoration:underline;pointer-events:auto;display:block;margin-top:4px;">Link do informacji</a>';
           showToast(msg, 'success');
         }
+        else if (val.includes('AD010102')) {
+          const copyDom = `navigator.clipboard.writeText('Do użytku domowego')`;
+          const copyProf = `navigator.clipboard.writeText('Do użytku profesjonalnego')`;
+          const msg = `<div style="font-size:0.9em; line-height:1.4;">
+            ℹ️ <b>AD010102: Odkurzacze standardowe</b><br><br>
+            ⚠️ <b>Atrybut Przeznaczenie</b> (Parametry (AD0108), URZĄDZENIA SPRZĄTAJĄCE):<br>
+            Tu wybieramy <b>zawsze</b>: <b>Do użytku domowego</b> lub <b>Do użytku profesjonalnego</b>.
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px;">
+              <button onclick="${copyDom}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 Do użytku domowego</button>
+              <button onclick="${copyProf}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 Do użytku profesjonalnego</button>
+            </div>
+          </div>`;
+          showToast(msg, 'info');
+        }
         else if (val.includes('AD012901')) {
+          const url = 'https://discord.com/channels/1349337217356664914/1359823445080408157/1574740994493120593';
+          const copyPrefix = `navigator.clipboard.writeText('Odkurzacz Piorący')`;
+          const copySpot = `navigator.clipboard.writeText('z funkcją pary spot cleaner')`;
           const msg = `<div style="font-size:0.9em; line-height:1.4;">
             ℹ️ <b>AD012901: Odkurzacze piorące</b><br><br>
             ⚠️ <b>Atrybut Przeznaczenie</b> (Parametry (AD0108), URZĄDZENIA SPRZĄTAJĄCE):<br>
-            Jeśli nie jest podane, dodajemy: <b>Do użytku domowego</b> lub <b>Do użytku profesjonalnego</b>.
+            Jeśli nie jest podane, dodajemy: <b>Do użytku domowego</b> lub <b>Do użytku profesjonalnego</b>.<br><br>
+            🆕 <b>Aktualizacja z dnia 24.11.2026 — Zmiana nazwy:</b><br>
+            ✅ Odkurzacz Piorący Marka model, cechy<br>
+            ✅ Odkurzacz Piorący marka model z funkcją pary spot cleaner, cechy<br>
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 5px; margin-bottom: 6px;">
+              <button onclick="${copyPrefix}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 Odkurzacz Piorący</button>
+              <button onclick="${copySpot}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 z funkcją pary spot cleaner</button>
+            </div>
+            🔗 <a href="${url}" target="_blank" style="color: #2196F3; text-decoration: underline; pointer-events: auto;">Źródło (Discord)</a>
           </div>`;
           showToast(msg, 'info');
         }
