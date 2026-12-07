@@ -491,6 +491,17 @@ if (window.hasTextTransformerLoaded) {
           </div>`;
           showToast(msg, 'info');
         }
+        else if (val.includes('AD040581')) {
+          const copyGroup = `navigator.clipboard.writeText('AD040800')`;
+          const msg = `<div style="font-size:0.9em; line-height:1.4;">
+            ℹ️ <b>AD040581: Wieszaki i haczyki</b><br><br>
+            ⚠️ Wieszaki na ubrania, proszę opracować w podgrupie <b>AD040800: AKCESORIA DO PRASOWANIA</b>.
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px;">
+              <button onclick="${copyGroup}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 AD040800</button>
+            </div>
+          </div>`;
+          showToast(msg, 'warning');
+        }
         else if (val.includes('AD040512')) {
           showToast(`ℹ️ AD040512: Deski do krojenia\nNazwa: Deska do krojenia LAMART Model (30 x 22 cm) Drewniany + Nóż (pierwsza jest podawana długość i tak ma też być w atrybucie)`, 'success');
         }
