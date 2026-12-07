@@ -313,6 +313,18 @@ if (window.hasTextTransformerLoaded) {
                       '<a href="' + url + '" target="_blank" style="color:#2196F3;text-decoration:underline;pointer-events:auto;display:block;margin-top:4px;">Link do informacji</a>';
           showToast(msg, 'success');
         }
+        else if (val.includes('AD011501')) {
+          const copyPrefix = `navigator.clipboard.writeText('Odkurzacz ')`;
+          const msg = `<div style="font-size:0.9em; line-height:1.4;">
+            ℹ️ <b>AD011501: Odkurzacze pionowe</b><br><br>
+            ✅ <b>Nazwa:</b> Odkurzacz Marka Model<br>
+            ⚠️ Nie wpisujemy <i>„Odkurzacz pionowy”</i> — zostaje tylko <b>Odkurzacz</b>.
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px;">
+              <button onclick="${copyPrefix}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 Odkurzacz</button>
+            </div>
+          </div>`;
+          showToast(msg, 'info');
+        }
         else if (val.includes('AD010102')) {
           const copyDom = `navigator.clipboard.writeText('Do użytku domowego')`;
           const copyProf = `navigator.clipboard.writeText('Do użytku profesjonalnego')`;
