@@ -319,9 +319,11 @@ if (window.hasTextTransformerLoaded) {
             ℹ️ <b>AD011501: Odkurzacze pionowe</b><br><br>
             ✅ <b>Nazwa:</b> Odkurzacz Marka Model<br>
             ⚠️ Nie wpisujemy <i>„Odkurzacz pionowy”</i> — zostaje tylko <b>Odkurzacz</b>.
-            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px;">
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px; margin-bottom: 8px;">
               <button onclick="${copyPrefix}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 Odkurzacz</button>
             </div>
+            ⏱️ <b>Atrybut Czas ładowania [h]</b> (Techniczne (AD0115), ODKURZACZE PIONOWE):<br>
+            Wpisujemy <b>największą wartość</b> (np. <b>5</b>; nie dodajemy przedziałów typu 4-5).
           </div>`;
           showToast(msg, 'info');
         }
