@@ -315,6 +315,7 @@ if (window.hasTextTransformerLoaded) {
         }
         else if (val.includes('AD011501')) {
           const copyPrefix = `navigator.clipboard.writeText('Odkurzacz ')`;
+          const copyDom = `navigator.clipboard.writeText('Do użytku domowego')`;
           const msg = `<div style="font-size:0.9em; line-height:1.4;">
             ℹ️ <b>AD011501: Odkurzacze pionowe</b><br><br>
             ✅ <b>Nazwa:</b> Odkurzacz Marka Model<br>
@@ -323,20 +324,31 @@ if (window.hasTextTransformerLoaded) {
               <button onclick="${copyPrefix}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 Odkurzacz</button>
             </div>
             ⏱️ <b>Atrybut Czas ładowania [h]</b> (Techniczne (AD0115), ODKURZACZE PIONOWE):<br>
-            Wpisujemy <b>największą wartość</b> (np. <b>5</b>; nie dodajemy przedziałów typu 4-5).
+            Wpisujemy <b>największą wartość</b> (np. <b>5</b>; nie dodajemy przedziałów typu 4-5).<br><br>
+            🏠 <b>Atrybut Przeznaczenie</b> (Parametry (AD0108), URZĄDZENIA SPRZĄTAJĄCE):<br>
+            Wpisujemy zawsze <b>„Do użytku domowego”</b>.
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px;">
+              <button onclick="${copyDom}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 Do użytku domowego</button>
+            </div>
           </div>`;
           showToast(msg, 'info');
         }
         else if (val.includes('AD010102')) {
           const copyDom = `navigator.clipboard.writeText('Do użytku domowego')`;
           const copyProf = `navigator.clipboard.writeText('Do użytku profesjonalnego')`;
+          const copyCyklon = `navigator.clipboard.writeText('Cyklonowy')`;
           const msg = `<div style="font-size:0.9em; line-height:1.4;">
             ℹ️ <b>AD010102: Odkurzacze standardowe</b><br><br>
             ⚠️ <b>Atrybut Przeznaczenie</b> (Parametry (AD0108), URZĄDZENIA SPRZĄTAJĄCE):<br>
             Tu wybieramy <b>zawsze</b>: <b>Do użytku domowego</b> lub <b>Do użytku profesjonalnego</b>.
-            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px;">
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px; margin-bottom: 8px;">
               <button onclick="${copyDom}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 Do użytku domowego</button>
               <button onclick="${copyProf}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 Do użytku profesjonalnego</button>
+            </div>
+            🌀 <b>Atrybut Typ filtra</b> (Filtry (AD0101), ODKURZACZE):<br>
+            Gdy mamy <b>Turbocyklonowy</b>, wpisujemy <b>Cyklonowy</b>.
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px;">
+              <button onclick="${copyCyklon}" style="padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;">📋 Cyklonowy</button>
             </div>
           </div>`;
           showToast(msg, 'info');
