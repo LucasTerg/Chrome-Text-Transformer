@@ -54,7 +54,7 @@
 /* Przypięty i rozciągalny */
 .text-transformer-toast.pinned {
   resize: both;
-  overflow: auto;
+  overflow: hidden;
   transition: none !important; /* Wyłącz animację podczas zmiany rozmiaru */
   transform: none !important;
   min-width: 200px;
@@ -62,7 +62,7 @@
 }
 .text-transformer-toast.pinned .toast-content {
   overflow: auto;
-  height: calc(100% - 25px);
+  height: 100%;
 }
 
 /* Pozycje */

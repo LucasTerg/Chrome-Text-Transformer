@@ -274,6 +274,41 @@ if (window.hasTextTransformerLoaded) {
           const url = 'https://discord.com/channels/1349337217356664914/1359823445080408157/1521766753317683330';
           showToast(`ℹ️ DO059905: Poszewki na poduszki\nnie posiada wyraźnego wzoru, a powierzchnia jest jednokolorowa, należy zastosować wartość „Jednolity”; nie posiada żadnego wykończenia, należy uzupełnić wartość „Bez wykończenia”.\n\nŹródło: <a href="${url}" target="_blank" style="color: #2196F3; text-decoration: underline; pointer-events: auto;">Link</a>`, 'success');
         }
+        else if (val.includes('DO059955')) {
+          const copyKwiat = `navigator.clipboard.writeText('Sztuczny kwiat ')`;
+          const copyRoslina = `navigator.clipboard.writeText('Sztuczna roślina ')`;
+          const td1 = 'padding:2px 8px 2px 0; vertical-align:top; border-bottom:1px solid #555;';
+          const td2 = 'padding:2px 0; border-bottom:1px solid #555;';
+          const btn = 'padding:2px 6px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:0.85em; pointer-events:auto;';
+          const msg = `<div style="font-size:0.85em; line-height:1.35;">
+            ℹ️ <b>DO059955: Sztuczne kwiaty i rośliny</b><br><br>
+            ✅ <b>Nazwa:</b> Sztuczny kwiat/Sztuczna roślina + MARKA + Model + Typ + Kolor.
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 5px; margin-bottom: 8px;">
+              <button onclick="${copyKwiat}" style="${btn}">📋 Sztuczny kwiat</button>
+              <button onclick="${copyRoslina}" style="${btn}">📋 Sztuczna roślina</button>
+            </div>
+            <table style="border-collapse:collapse; margin-bottom:8px;">
+              <tr><td style="${td1}"><b>Atrybut</b></td><td style="${td2}"><b>Przykłady lub wartości z komunikatu</b></td></tr>
+              <tr><td style="${td1}">Kolor dominujący</td><td style="${td2}">Żółty</td></tr>
+              <tr><td style="${td1}">Łatwość czyszczenia</td><td style="${td2}">Nie</td></tr>
+              <tr><td style="${td1}">Materiał wykonania</td><td style="${td2}">Pianka, Tworzywo sztuczne</td></tr>
+              <tr><td style="${td1}">Możliwość formowania</td><td style="${td2}">Tak</td></tr>
+              <tr><td style="${td1}">Odporność na wilgoć</td><td style="${td2}">Tak</td></tr>
+              <tr><td style="${td1}">Rodzaj produktu</td><td style="${td2}">Gałązka, bukiet, kwiat doniczkowy, drzewko, trawa</td></tr>
+              <tr><td style="${td1}">Rodzaj wykończenia</td><td style="${td2}">Matowy, połysk, brokat</td></tr>
+              <tr><td style="${td1}">Styl</td><td style="${td2}">Nowoczesny, boho</td></tr>
+              <tr><td style="${td1}">Wysokość [cm]</td><td style="${td2}">20</td></tr>
+              <tr><td style="${td1}">Zastosowanie</td><td style="${td2}">Zewnętrzne, wewnętrzne, uniwersalne</td></tr>
+              <tr><td style="${td1}">Typ</td><td style="${td2}">tulipany, storczyki, bratki, róże, chryzantemy, pelargonie, piwonie, palmy, słoneczniki, gwiazdy betlejemskie, hortensje, hiacynty, stokrotki</td></tr>
+            </table>
+            🌿 <b>Możliwość formowania:</b> czy gałązki lub pojedyncze kwiaty można wyginać (zwykle zawierają drut).<br>
+            ✨ <b>Rodzaj wykończenia</b> można określić ze zdjęcia.<br>
+            🌸 <b>Typ:</b> jeśli producent nie wskazuje nazwy kwiatu, stosować <b>„Kwiat”</b> lub <b>„Roślina”</b>, bez nadużywania tych wartości.<br>
+            ⚠️ <b>Nie zgadywać gatunku na podstawie AI</b> — dyskusja z 17.03 przypomina o regule źródłowej.<br><br>
+            📄 <i>Źródło: AD_aktualne_wytyczne_do_weryfikacji_v0.9.pdf, strona 23, dyskusja DC 17.03.2026</i>
+          </div>`;
+          showToast(msg, 'info');
+        }
         else if (val.includes('AD023200')) {
           const copyPrefix = `navigator.clipboard.writeText('Air Fryer Frytkownica beztłuszczowa ')`;
           const msg = `<div style="font-size:0.9em; line-height:1.4;">
