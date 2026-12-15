@@ -735,14 +735,37 @@ if (window.hasTextTransformerLoaded) {
             <a href="${url}" target="_blank" style="color:#2196F3;text-decoration:underline;pointer-events:auto;">Źródło (Discord)</a></div>`;
           showToast(msg, 'success');
         }
+        else if (val.includes('FM070110')) {
+          const url = 'https://discord.com/channels/1349337217356664914/1359823445080408157/1582314890599866431';
+          const copyPlyn = `navigator.clipboard.writeText('Płyn do prania ')`;
+          const copyZel = `navigator.clipboard.writeText('Żel')`;
+          const copyAutoDose = `navigator.clipboard.writeText('do pralek z AutoDose')`;
+          const msg = `<div style="font-size:0.9em; line-height:1.4;">
+            ℹ️ <b>FM070110: Płyny do prania</b><br><br>
+            ⚠️ Żele do prania jako <b>Płyn do prania</b> opracowujemy tutaj.<br><br>
+            ✅ <b>Wzór nazwy:</b><br>
+            <i>Płyn do prania MARKA model pojemność + Żel + (jeśli jest do autodozowania) do pralek z AutoDose</i>
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px; margin-bottom: 6px;">
+              <button onclick="${copyPlyn}" style="padding:4px 8px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:1em; pointer-events:auto;">📋 Płyn do prania</button>
+              <button onclick="${copyZel}" style="padding:4px 8px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:1em; pointer-events:auto;">📋 Żel</button>
+              <button onclick="${copyAutoDose}" style="padding:4px 8px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:1em; pointer-events:auto;">📋 do pralek z AutoDose</button>
+            </div>
+            🔗 <a href="${url}" target="_blank" style="color:#2196F3;text-decoration:underline;pointer-events:auto;">Źródło (Discord 15.12.2026)</a>
+          </div>`;
+          showToast(msg, 'success');
+        }
         else if (val.includes('FM070111')) {
           const url = 'https://discord.com/channels/1349337217356664914/1359823445080408157/1409856241567797270';
+          const url2 = 'https://discord.com/channels/1349337217356664914/1359823445080408157/1582314890599866431';
           const copy1 = `navigator.clipboard.writeText('do białych tkanin')`;
           const copy2 = `navigator.clipboard.writeText('do kolorowych tkanin')`;
           const copy3 = `navigator.clipboard.writeText('Uniwersalny')`;
           const copy4 = `navigator.clipboard.writeText('hipoalergiczny')`;
           const copy5 = `navigator.clipboard.writeText('z keratyną')`;
           const copy6 = `navigator.clipboard.writeText('dla niemowląt')`;
+          const copyPlyn = `navigator.clipboard.writeText('Płyn do prania ')`;
+          const copyZel = `navigator.clipboard.writeText('Żel')`;
+          const copyAutoDose = `navigator.clipboard.writeText('do pralek z AutoDose')`;
           const msg = `<div style="font-size:0.9em; line-height:1.4;">ℹ️ <b>FM070111: Żele do prania</b><br>
             Na końcu nazwy wpisujemy jak w proszkach do prania:<br>
             ✅ <i>Rodzaj produktu (Proszek do prania) + MARKA + model (np. ProCare/Spring Freshness) + pojemność (w wersji np. 4500 ml) + do białych/kolorowych tkanin + hipoalergiczny/z keratyna/dla niemowląt</i><br><br>
@@ -754,7 +777,16 @@ if (window.hasTextTransformerLoaded) {
               <button onclick="${copy5}" style="padding:4px 8px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:1em; pointer-events:auto;">📋 z keratyną</button>
               <button onclick="${copy6}" style="padding:4px 8px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:1em; pointer-events:auto;">📋 dla niemowląt</button>
             </div>
-            <a href="${url}" target="_blank" style="color:#2196F3;text-decoration:underline;pointer-events:auto;">Źródło (Discord)</a></div>`;
+            <a href="${url}" target="_blank" style="color:#2196F3;text-decoration:underline;pointer-events:auto;">Źródło (Discord)</a><br><br>
+            🆕 <b>Aktualizacja z dnia 15.12.2026:</b><br>
+            ⚠️ Żele do prania opracować w <b>płynach do prania</b> — wzór nazwy:<br>
+            ✅ <i>Płyn do prania MARKA model pojemność + Żel + (jeśli jest do autodozowania) do pralek z AutoDose</i><br>
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-top: 5px; margin-bottom: 6px;">
+              <button onclick="${copyPlyn}" style="padding:4px 8px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:1em; pointer-events:auto;">📋 Płyn do prania</button>
+              <button onclick="${copyZel}" style="padding:4px 8px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:1em; pointer-events:auto;">📋 Żel</button>
+              <button onclick="${copyAutoDose}" style="padding:4px 8px; cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:4px; font-size:1em; pointer-events:auto;">📋 do pralek z AutoDose</button>
+            </div>
+            🔗 <a href="${url2}" target="_blank" style="color:#2196F3;text-decoration:underline;pointer-events:auto;">Aktualizacja (Discord 15.12.2026)</a></div>`;
           showToast(msg, 'success');
         }
       });
